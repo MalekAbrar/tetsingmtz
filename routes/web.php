@@ -146,17 +146,26 @@ use App\Http\Controllers\Admin\AboutSectionController;
 Route::prefix('admin')->middleware('auth')->group(function () {
     Route::resource('about-sections', AboutSectionController::class);
 });
-Route::resource('projects', ProjectController::class)->except(['show']);
-
 
 Route::resource('about-sections', AboutSectionController::class)->only(['index', 'edit', 'update']);
+
+Route::resource('projects', ProjectController::class)->except(['show']);
 
 
 Route::prefix('admin')->name('admin.')->middleware('auth')->group(function () {
     Route::resource('services', \App\Http\Controllers\Admin\ServiceController::class);
 });
 
+// Route::resource('testimonials', \App\Http\Controllers\Admin\TestimonialController::class);
 
+// use App\Http\Controllers\FrontendController;
+
+// Route::get('/', [FrontendController::class, 'home'])->name('home');
+
+
+use App\Http\Controllers\Admin\ServiceController;
+
+Route::get('/', [ServiceController::class, 'showFrontend'])->name('home');
 
 
 

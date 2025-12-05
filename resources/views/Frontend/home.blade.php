@@ -145,45 +145,38 @@
 
 <!-- About Section -->
 <!-- <section class="py-16"> -->
-  <div class="max-w-7xl mx-auto px-6">
-    <h3 class="section-title text-center mb-4">About</h3>
-    <p class="text-center text-lg">
-      Innovating the Digital Future with Technology & Passion
-    </p>
-  </div>
-
-<section id="about" class="py-16 bg-white">
-  <div class="max-w-6xl mx-auto px-6">
-    <h2 class="text-4xl font-bold mb-6 text-gray-900 text-center" data-aos="fade-up">
+  <section id="about" class="py-20 bg-gradient-to-r from-blue-50 to-indigo-100">
+  <div class="w-full px-6">
+    <h2 class="text-5xl font-bold mb-6 text-gray-900 text-center" data-aos="fade-up">
       Who We Are
     </h2>
-    <p class="text-lg text-gray-700 text-center max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+    <p class="text-lg text-gray-700 text-center max-w-4xl mx-auto" data-aos="fade-up" data-aos-delay="100">
       MTZInfotech is a dynamic and innovative IT company delivering top-notch digital solutions globally.
       We specialize in web development, mobile apps, AI-powered systems, and digital marketing. Our mission
       is to help businesses grow through the power of cutting-edge technology.
     </p>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-14">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 mt-16 px-4 lg:px-16">
       
       <!-- Card 1 -->
-      <div class="bg-white p-8 rounded-3xl shadow-md hover:shadow-2xl transition-all border border-blue-100" data-aos="fade-up" data-aos-delay="200">
-        <div class="text-4xl font-extrabold text-blue-600 mb-2">10+ Years</div>
-        <h3 class="text-xl font-semibold text-gray-800">Experience</h3>
-        <p class="mt-2 text-gray-600">Serving startups & enterprises with scalable tech solutions across industries.</p>
+      <div class="bg-white p-10 rounded-3xl shadow-lg hover:shadow-xl transition-all border-t-4 border-blue-500" data-aos="fade-up" data-aos-delay="200">
+        <div class="text-5xl font-extrabold text-blue-600 mb-3">10+ Years</div>
+        <h3 class="text-2xl font-semibold text-gray-800 mb-2">Experience</h3>
+        <p class="text-gray-600">Serving startups & enterprises with scalable tech solutions across industries.</p>
       </div>
 
       <!-- Card 2 -->
-      <div class="bg-white p-8 rounded-3xl shadow-md hover:shadow-2xl transition-all border border-green-100" data-aos="fade-up" data-aos-delay="300">
-        <div class="text-4xl font-extrabold text-green-600 mb-2">100+</div>
-        <h3 class="text-xl font-semibold text-gray-800">Projects Delivered</h3>
-        <p class="mt-2 text-gray-600">High-performing digital solutions trusted by businesses worldwide.</p>
+      <div class="bg-white p-10 rounded-3xl shadow-lg hover:shadow-xl transition-all border-t-4 border-green-500" data-aos="fade-up" data-aos-delay="300">
+        <div class="text-5xl font-extrabold text-green-600 mb-3">100+</div>
+        <h3 class="text-2xl font-semibold text-gray-800 mb-2">Projects Delivered</h3>
+        <p class="text-gray-600">High-performing digital solutions trusted by businesses worldwide.</p>
       </div>
 
       <!-- Card 3 -->
-      <div class="bg-white p-8 rounded-3xl shadow-md hover:shadow-2xl transition-all border border-purple-100" data-aos="fade-up" data-aos-delay="400">
-        <div class="text-4xl font-extrabold text-purple-600 mb-2">24/7</div>
-        <h3 class="text-xl font-semibold text-gray-800">Support</h3>
-        <p class="mt-2 text-gray-600">Always-on tech support ensuring uninterrupted operations and client trust.</p>
+      <div class="bg-white p-10 rounded-3xl shadow-lg hover:shadow-xl transition-all border-t-4 border-purple-500" data-aos="fade-up" data-aos-delay="400">
+        <div class="text-5xl font-extrabold text-purple-600 mb-3">24/7</div>
+        <h3 class="text-2xl font-semibold text-gray-800 mb-2">Support</h3>
+        <p class="text-gray-600">Always-on tech support ensuring uninterrupted operations and client trust.</p>
       </div>
 
     </div>
@@ -304,114 +297,90 @@ $stats = \App\Models\PerformanceStat::all();
 
 
 <!-- Our Services -->
+  <section id="services" class="py-5 bg-light">
+
+
+  <!-- Bootstrap & Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+
+  <!-- NEW CODE -->
 <section id="services" class="py-5 bg-light">
+  <!-- Bootstrap & Icons CDN (Only include once in your layout) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
 
+  <style>
+    :root {
+      --navbar-color: #0d3b66;
+    }
 
-<!-- Bootstrap & Icons CDN -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    .service-card {
+      position: relative;
+      overflow: hidden;
+      background: #fff;
+      border-radius: 16px;
+      padding: 30px 20px;
+      height: 280px;
+      transition: all 0.3s ease-in-out;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      cursor: pointer;
+    }
 
-<style>
-  /* Navbar color */
-  :root {
-    --navbar-color: #0d3b66; /* Change this to your navbar background color */
-  }
+    .service-card i {
+      color: var(--navbar-color);
+      transition: transform 0.3s;
+    }
 
-  .service-card {
-    position: relative;
-    overflow: hidden;
-    background: #fff;
-    border-radius: 16px;
-    padding: 30px 20px;
-    height: 280px;
-    transition: all 0.3s ease-in-out;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-    cursor: pointer;
-  }
+    .service-card:hover i {
+      transform: scale(1.2);
+    }
 
-  .service-card i {
-    color: var(--navbar-color);
-    transition: transform 0.3s;
-  }
+    .hover-box {
+      position: absolute;
+      bottom: -100%;
+      left: 0;
+      width: 100%;
+      background-color: var(--navbar-color);
+      color: white;
+      padding: 15px;
+      font-size: 14px;
+      line-height: 1.5;
+      border-bottom-left-radius: 16px;
+      border-bottom-right-radius: 16px;
+      transition: bottom 0.4s ease;
+    }
 
-  .service-card:hover i {
-    transform: scale(1.2);
-  }
+    .service-card:hover .hover-box {
+      bottom: 0;
+    }
+  </style>
 
-  .hover-box {
-    position: absolute;
-    bottom: -100%;
-    left: 0;
-    width: 100%;
-    background-color: var(--navbar-color); /* Navbar color used here */
-    color: white;
-    padding: 15px;
-    font-size: 14px;
-    line-height: 1.5;
-    border-bottom-left-radius: 16px;
-    border-bottom-right-radius: 16px;
-    transition: bottom 0.4s ease;
-  }
+  <div class="container my-5">
+   <h2 class="section-title text-center mb-4">Our Services</h2>
+    <p class="text-center mb-5">Hover over each service to know more.</p>
 
-  .service-card:hover .hover-box {
-    bottom: 0;
-  }
-</style>
-
-<div class="container my-5">
-  <h2 class="text-center mb-4">Our Services</h2>
-  <p class="text-center mb-5">Hover over each service to know more.</p>
-
-  <div class="row text-center gy-4">
-    <!-- Card 1 -->
-    <div class="col-md-3">
-      <div class="service-card">
-        <i class="bi bi-globe2 fs-1 mb-2"></i>
-        <h5 class="fw-bold">Web Development</h5>
-        <p class="text-muted">Modern websites</p>
-        <div class="hover-box">
-          We build fast, responsive websites using Laravel, React & more.
+    <div class="row text-center gy-4">
+      @forelse($services as $service)
+        <div class="col-md-3">
+          <div class="service-card">
+            <i class="{{ $service->icon }} fs-1 mb-2"></i>
+            <h5 class="fw-bold">{{ $service->title }}</h5>
+            <p class="text-muted">{{ $service->subtitle }}</p>
+            <div class="hover-box">
+              {{ $service->description }}
+            </div>
+          </div>
         </div>
-      </div>
-    </div>
-
-    <!-- Card 2 -->
-    <div class="col-md-3">
-      <div class="service-card">
-        <i class="bi bi-phone fs-1 mb-2"></i>
-        <h5 class="fw-bold">App Development</h5>
-        <p class="text-muted">iOS & Android</p>
-        <div class="hover-box">
-          Mobile apps built with Flutter, Swift, Kotlin — tailor-made to your needs.
-        </div>
-      </div>
-    </div>
-
-    <!-- Card 3 -->
-    <div class="col-md-3">
-      <div class="service-card">
-        <i class="bi bi-palette fs-1 mb-2"></i>
-        <h5 class="fw-bold">UI/UX Design</h5>
-        <p class="text-muted">Clean & creative</p>
-        <div class="hover-box">
-          User-first interfaces designed to boost engagement and conversions.
-        </div>
-      </div>
-    </div>
-
-    <!-- Card 4 -->
-    <div class="col-md-3">
-      <div class="service-card">
-        <i class="bi bi-people fs-1 mb-2"></i>
-        <h5 class="fw-bold">Hire Resources</h5>
-        <p class="text-muted">Experts on-demand</p>
-        <div class="hover-box">
-          Hire experienced developers, designers & marketers on demand.
-        </div>
-      </div>
+      @empty
+        <div class="col-12 text-center text-muted">No services found.</div>
+      @endforelse
     </div>
   </div>
-</div>
+</section>
+
+
 
 
   <!-- Job Vacancies -->
@@ -801,63 +770,46 @@ $stats = \App\Models\PerformanceStat::all();
 </style>
 
 
-
-
-<!-- Swiper JS -->
-<!-- <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
-
- Swiper Initialization Script 
-<script>
-  const swiper = new Swiper('.portfolio-swiper', {
-    loop: true,
-    spaceBetween: 30,
-    slidesPerView: 1,
-    navigation: {
-      nextEl: '.swiper-button-next',
-      prevEl: '.swiper-button-prev',
-    },
-    pagination: {
-      el: '.swiper-pagination',
-      clickable: true,
-    },
-    autoplay: {
-      delay: 3000,
-    },
-    breakpoints: {
-      768: {
-        slidesPerView: 2,
-      },
-      992: {
-        slidesPerView: 3,
-      },
-    },
-  });
-</script> -->
-
-
-
 <!-- testimonial  -->
 @php
   $testimonials = \App\Models\Testimonial::latest()->get();
 @endphp
 
-<section class="py-16 bg-gray-50 dark:bg-gray-900">
-  <div class="max-w-7xl mx-auto px-4 text-center">
-    <h2 class="text-4xl font-extrabold text-gray-800 dark:text-white mb-12">What Our Clients Say</h2>
+<section class="py-20 bg-gray-50 dark:bg-gray-900">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-4xl md:text-5xl font-extrabold text-gray-800 dark:text-white mb-4">
+        What Our Clients Say
+      </h2>
+      <p class="text-gray-500 dark:text-gray-300 text-lg">We’re proud to have made an impact.</p>
+    </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
       @foreach($testimonials as $testimonial)
-        <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-xl transition duration-300 text-left">
-          <p class="text-gray-600 dark:text-gray-300 italic mb-4">“{{ $testimonial->quote }}”</p>
-          <div class="flex items-center space-x-4">
-            <img src="{{ asset('storage/' . $testimonial->image) }}" alt="{{ $testimonial->name }}" class="w-12 h-12 rounded-full border-2 border-indigo-500">
-            <div>
-              <h4 class="text-md font-semibold text-gray-900 dark:text-white">{{ $testimonial->name }}</h4>
-              <span class="text-sm text-gray-500 dark:text-gray-400">{{ $testimonial->position }}</span>
+        <div class="bg-white dark:bg-gray-800 p-6 rounded-2xl shadow-lg hover:shadow-2xl transform hover:-translate-y-1 transition duration-300">
+          <div class="flex flex-col justify-between h-full">
+            <p class="text-gray-700 dark:text-gray-300 italic text-base mb-6 relative">
+              <svg class="w-6 h-6 text-indigo-400 absolute -top-2 -left-2" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M7.17 6.17a4.5 4.5 0 00-4.17 4.83 4.5 4.5 0 004.83 4.17 4.5 4.5 0 004.17-4.83A4.5 4.5 0 007.17 6.17zm0 2a2.5 2.5 0 012.5 2.5 2.5 2.5 0 01-2.5 2.5 2.5 2.5 0 01-2.5-2.5 2.5 2.5 0 012.5-2.5zM16.83 6.17a4.5 4.5 0 00-4.17 4.83 4.5 4.5 0 004.83 4.17 4.5 4.5 0 004.17-4.83 4.5 4.5 0 00-4.83-4.17zm0 2a2.5 2.5 0 012.5 2.5 2.5 2.5 0 01-2.5 2.5 2.5 2.5 0 01-2.5-2.5 2.5 2.5 0 012.5-2.5z" />
+              </svg>
+              “{{ $testimonial->quote }}”
+            </p>
+
+            <div class="flex items-center mt-4">
+              <img src="{{ asset('storage/' . $testimonial->image) }}"
+                   alt="{{ $testimonial->name }}"
+                   class="w-14 h-14 rounded-full border-4 border-indigo-500 object-cover">
+              <div class="ml-4">
+                <h4 class="text-lg font-semibold text-gray-900 dark:text-white">{{ $testimonial->name }}</h4>
+                <span class="text-sm text-gray-500 dark:text-gray-400">{{ $testimonial->position }}</span>
+              </div>
             </div>
-            <div class="flex ml-auto">
+
+            <!-- Rating -->
+            <div class="flex items-center mt-4">
               @for ($i = 1; $i <= 5; $i++)
-                <svg class="w-4 h-4 {{ $i <= $testimonial->rating ? 'text-yellow-400' : 'text-gray-300 dark:text-gray-600' }}" fill="currentColor" viewBox="0 0 20 20">
+                <svg class="w-5 h-5 {{ $i <= $testimonial->rating ? 'text-yellow-400' : 'text-gray-300 dark:text-gray-600' }}"
+                     fill="currentColor" viewBox="0 0 20 20">
                   <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.065 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.065 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.176 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.065-3.292a1 1 0 00-.364-1.118L2.396 8.719c-.783-.57-.38-1.81.588-1.81h3.462a1 1 0 00.95-.69l1.065-3.292z"/>
                 </svg>
               @endfor
@@ -868,48 +820,70 @@ $stats = \App\Models\PerformanceStat::all();
     </div>
   </div>
 </section>
-
-
 @if(session('success'))
     <div style="color: green;">
         {{ session('success') }}
     </div>
 @endif
 <!-- Contact Section -->
-<section id="contact" class="container py-5" data-aos="fade-up" data-aos-duration="1000">
-  <h2 class="section-title text-center text-white fs-3 mb-2">Contact Us</h2>
-  <p class="text-center text-light mb-1 small">---Feel Free To Contact Us---</p>
-  <p class="text-center text-light mb-4 small">Reach out to discuss your project or request a quote.</p>
+<section id="contact" class="container-fluid py-5" data-aos="fade-up" data-aos-duration="1000">
+  <div class="mx-auto" style="max-width: 1200px;">
+    <h2 class="section-title text-center text-white fs-3 mb-2">Contact Us</h2>
+    <p class="text-center text-light small mb-1">--- Feel Free To Contact Us ---</p>
+    <p class="text-center text-light small mb-4">Reach out to discuss your project or request a quote.</p>
 
-  <div class="row justify-content-center align-items-center">
-    <!-- Left: Form -->
-    <div class="col-md-6">
-      <form action="{{ route('Frontend.contact') }}" method="POST" class="mx-auto" style="max-width: 400px;">
-        @csrf
-        <div class="mb-2">
-          <input type="text" name="name" class="form-control form-control-sm" placeholder="Your Name" required />
-        </div>
-        <div class="mb-2">
-          <input type="email" name="email" class="form-control form-control-sm" placeholder="Your Email" required />
-        </div>
-        <div class="mb-3">
-          <textarea name="message" rows="3" class="form-control form-control-sm" placeholder="Your Message" required></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary btn-sm w-100">Send Message</button>
-      </form>
-    </div>
+    <div class="row g-4">
+      <!-- Left: Contact Form -->
+      <div class="col-lg-6">
+        <div class="bg-white rounded-4 shadow-sm p-4 h-100">
+          <form action="{{ route('Frontend.contact') }}" method="POST" novalidate>
+            @csrf
+            <div class="mb-3">
+              <label for="name" class="form-label small text-muted">Your Name</label>
+              <input type="text" id="name" name="name" class="form-control form-control-sm" placeholder="John Doe" required>
+            </div>
 
-    <!-- Right: Illustration / Contact Info -->
-    <div class="col-md-6 text-center mt-4 mt-md-0">
-      <img src="https://cdni.iconscout.com/illustration/premium/thumb/customer-support-9131780-7447031.png" 
-           alt="Customer Support" class="img-fluid" style="max-width: 350px;">
-      <p class="text-light mt-3 small">Need a quick answer? We're just a message away! 🚀</p>
+            <div class="mb-3">
+              <label for="email" class="form-label small text-muted">Your Email</label>
+              <input type="email" id="email" name="email" class="form-control form-control-sm" placeholder="you@example.com" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label small text-muted">Message</label>
+              <textarea id="message" name="message" rows="4" class="form-control form-control-sm" placeholder="Tell us how we can help..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-sm w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Right: IT Company Info -->
+      <div class="col-lg-6">
+        <div class="p-4 bg-dark text-white rounded-4 shadow-lg h-100 d-flex flex-column justify-content-center">
+          <h4 class="mb-3">MTZInfotech - Your IT Partner</h4>
+          <ul class="list-unstyled small mb-4">
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Web & App Development</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i> UI/UX Design Services</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Branding & SEO Optimization</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i> Software & ERP Solutions</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i> 24/7 Client Support</li>
+          </ul>
+
+          <div class="mb-3">
+            <p class="mb-1"><strong>Email:</strong> support@mtzinfotech.com</p>
+            <p class="mb-1"><strong>Phone:</strong> +91 98765 43210</p>
+            <p class="mb-1"><strong>Address:</strong> Surat, Gujarat, India</p>
+          </div>
+
+          <a href="#contact" class="btn btn-outline-light btn-sm mt-auto align-self-start">
+            Talk to Our Team
+          </a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
-
-
-
 
 <!-- Footer -->
 @php
@@ -1009,11 +983,6 @@ $stats = \App\Models\PerformanceStat::all();
 }
     </style>
 
-
-      
-   
-
-
     </div>
 
     <hr class="bg-secondary mt-4">
@@ -1023,12 +992,6 @@ $stats = \App\Models\PerformanceStat::all();
     </div>
   </div>
 </footer>
-
-
-
-
-
-
 <!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>

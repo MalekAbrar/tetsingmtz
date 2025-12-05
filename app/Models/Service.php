@@ -6,11 +6,10 @@ use Illuminate\Database\Eloquent\Model;
 
 class Service extends Model
 {
+    // ✅ Fix: use correct table name
+    protected $table = "services";
 
-    protected $table = "service";
-     protected $fillable = [
+    protected $fillable = [
         'icon', 'title', 'subtitle', 'description',
     ];
 }
-
-  

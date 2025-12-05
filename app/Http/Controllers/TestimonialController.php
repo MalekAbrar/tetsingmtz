@@ -61,7 +61,7 @@ class TestimonialController extends Controller
      */
     public function edit(Testimonial $testimonial)
     {
-        $testimonial = Testimonial::findOrFail($id);
+        // $testimonial = Testimonial::findOrFail($id);
         return view('admin.testimonials.edit', compact('testimonial'));
     }
 
@@ -70,7 +70,7 @@ class TestimonialController extends Controller
      */
     public function update(Request $request, Testimonial $testimonial)
     {
-       $testimonial = Testimonial::findOrFail($id);
+    //    $testimonial = Testimonial::findOrFail($id);
 
         $request->validate([
             'name' => 'required|string|max:255',
@@ -97,7 +97,7 @@ class TestimonialController extends Controller
      */
     public function destroy(Testimonial $testimonial)
     {
-       $testimonial = Testimonial::findOrFail($id);
+    //    $testimonial = Testimonial::findOrFail($id);
 
         // Optionally delete image file from storage if needed
         // Storage::disk('public')->delete($testimonial->image);

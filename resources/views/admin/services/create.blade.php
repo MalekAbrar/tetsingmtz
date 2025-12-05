@@ -37,8 +37,10 @@
             <textarea name="description" class="form-control" rows="4" required></textarea>
         </div>
 
-        <button type="submit" class="btn btn-success">Add Service</button>
+        <button type="submit" class="btn btn-success">Add Services</button>
         <a href="{{ route('admin.services.index') }}" class="btn btn-secondary">Back</a>
     </form>
 </div>
 @endsection
+
+

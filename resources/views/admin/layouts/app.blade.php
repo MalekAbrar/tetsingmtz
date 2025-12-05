@@ -6,6 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
   <style>
     body {
       font-family: "Poppins", sans-serif;
@@ -149,10 +152,11 @@
         <span class="icon">🏠</span>
         <span class="text">Dashboard</span>
       </a>
-      <a href="#">
-        <span class="icon">👥</span>
-        <span class="text">Users</span>
-      </a>
+    <a href="{{ route('about-sections.index') }}">
+    <span class="icon">👥</span>
+    <span class="text">Users</span>
+</a>
+
       <a href="{{ route('admin.sliders.index') }}">
   <span class="icon">🖼️</span>
   <span class="text">Sliders</span>
@@ -177,10 +181,10 @@
         <span class="icon">📁</span>
         <span class="text">Projects</span>
       </a>
-      <a href="#">
-        <span class="icon">📝</span>
-        <span class="text">Blogs</span>
-      </a>
+      <a href="{{ route('testimonials.index') }}">
+    <span class="icon">📝</span>
+    <span class="text">Testimonials</span>
+</a>
      
       <a href="{{ route('admin.footer.edit') }}">
         <span class="icon">⚙️</span>
